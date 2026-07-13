@@ -22,7 +22,7 @@ export default function ContactFooter({
         <div className="mt-8 flex flex-col items-center gap-3">
           <a
             href={`mailto:${contact.email}`}
-            className="comic-panel inline-block bg-neon px-6 py-3 font-comic text-xl md:text-2xl tracking-wider text-night shadow-[6px_6px_0_#000] transition-transform hover:-translate-y-0.5 hover:bg-neon-bright"
+            className="lowercase comic-panel inline-block bg-neon px-6 py-3 font-comic text-xl md:text-2xl tracking-wider text-night shadow-[6px_6px_0_#000] transition-transform hover:-translate-y-0.5 hover:bg-neon-bright"
           >
             {contact.email}
           </a>
@@ -40,6 +40,7 @@ export default function ContactFooter({
           {contact.socials.map((social) => (
             <li key={social.label}>
               <a
+                target="_blank"
                 href={social.href}
                 className="comic-panel border-[3px] inline-block bg-panel px-4 py-1.5 font-comic tracking-wider text-neon hover:text-neon-bright hover:-translate-y-0.5 transition-transform"
               >
@@ -50,8 +51,7 @@ export default function ContactFooter({
         </ul>
 
         <p className="mt-12 text-xs text-paper/50">
-          © {new Date().getFullYear()} {contact.name} — {contact.role}. Drawn in
-          SVG, animated with GSAP, shipped with Next.js.
+          © {new Date().getFullYear()} {contact.name} — {contact.role}
         </p>
       </div>
     </footer>

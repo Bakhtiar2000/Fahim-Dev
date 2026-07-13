@@ -11,7 +11,7 @@ type StickyCTAProps = {
  */
 export default function StickyCTA({ emphasized }: StickyCTAProps) {
   const handleClick = () => {
-    const target = document.getElementById("case-files");
+    const target = document.getElementById("contact");
     if (!target) return;
     const prefersReduced = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
@@ -23,7 +23,7 @@ export default function StickyCTA({ emphasized }: StickyCTAProps) {
     <button
       type="button"
       onClick={handleClick}
-      aria-label="Skip to my projects — here I am to rescue you"
+      aria-label="Skip to contact information — here I am to rescue you"
       className={`fixed bottom-5 right-5 z-50 comic-panel font-comic tracking-wider transition-all duration-500 cursor-pointer ${
         emphasized
           ? "cta-pulse scale-110 bg-neon text-night text-lg md:text-2xl px-5 py-3 md:px-7"

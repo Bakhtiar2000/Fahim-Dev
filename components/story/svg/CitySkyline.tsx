@@ -20,11 +20,11 @@ export default function CitySkyline({ className, ...rest }: CitySkylineProps) {
         {/* window grids */}
         <pattern id="win-cyan" width="18" height="26" patternUnits="userSpaceOnUse">
           <rect width="18" height="26" fill="transparent" />
-          <rect x="4" y="6" width="7" height="11" fill="#2ee6d6" opacity="0.35" />
+          <rect x="4" y="6" width="7" height="11" fill="#2ee6d6" opacity="0.55" />
         </pattern>
         <pattern id="win-magenta" width="20" height="28" patternUnits="userSpaceOnUse">
           <rect width="20" height="28" fill="transparent" />
-          <rect x="5" y="7" width="7" height="11" fill="#ff2e63" opacity="0.3" />
+          <rect x="5" y="7" width="7" height="11" fill="#ff2e63" opacity="0.5" />
         </pattern>
         <linearGradient id="sky-haze" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#8b5cf6" stopOpacity="0.12" />
@@ -81,8 +81,8 @@ export default function CitySkyline({ className, ...rest }: CitySkylineProps) {
           <rect x="1390" y="380" width="120" height="180" />
         </g>
         {/* windows on front hulks */}
-        <rect x="492" y="372" width="136" height="180" fill="url(#win-cyan)" opacity="0.7" />
-        <rect x="972" y="402" width="146" height="150" fill="url(#win-magenta)" opacity="0.7" />
+        <rect x="492" y="372" width="136" height="180" fill="url(#win-cyan)" opacity="0.9" />
+        <rect x="972" y="402" width="146" height="150" fill="url(#win-magenta)" opacity="0.9" />
 
         {/* neon signage bars */}
         <rect x="30" y="400" width="90" height="12" rx="4" fill="#2ee6d6" opacity="0.9" />

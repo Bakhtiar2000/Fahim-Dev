@@ -6,10 +6,10 @@ export const contact = {
   phone: "+8801879379797",
   // TODO: replace placeholder hrefs with real profile URLs
   socials: [
-    { label: "GitHub", href: "#TODO-github" },
-    { label: "LinkedIn", href: "#TODO-linkedin" },
-    { label: "CodeChef", href: "#TODO-codechef" },
-    { label: "Codeforces", href: "#TODO-codeforces" },
+    { label: "GitHub", href: "https://github.com/Bakhtiar2000" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/mdbakhtiarfahim" },
+    { label: "CodeChef", href: "https://www.codechef.com/users/bakhtiar2000" },
+    { label: "Codeforces", href: "https://codeforces.com/profile/bakhtiar2000" },
   ],
 };
 

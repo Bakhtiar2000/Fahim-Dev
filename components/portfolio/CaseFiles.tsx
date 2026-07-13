@@ -75,12 +75,14 @@ export default function CaseFiles({ projects }: { projects: Project[] }) {
                 <div className="flex gap-3 pt-1">
                   {/* TODO: replace placeholder hrefs with real URLs */}
                   <a
+                    target="_blank"
                     href={project.liveHref}
                     className="comic-panel border-[3px] bg-neon px-3 py-1 font-comic tracking-wider text-night hover:bg-neon-bright"
                   >
                     LIVE
                   </a>
                   <a
+                    target="_blank"
                     href={project.repoHref}
                     className="comic-panel border-[3px] bg-night px-3 py-1 font-comic tracking-wider text-neon hover:text-neon-bright"
                   >

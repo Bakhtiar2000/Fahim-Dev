@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Md Bakhtiar Fahim — The Last Engineer",
     description:
-      "The city was overrun by broken builds and bad hires. Then the signal was answered. Full Stack Web Developer, Dhaka, Bangladesh.",
+      "The city was overrun by broken builds and bad hires. Then came the saviour. Full Stack Web Developer, Dhaka, Bangladesh.",
     type: "website",
     locale: "en_US",
   },
